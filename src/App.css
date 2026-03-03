@@ -1,0 +1,17 @@
+/* .polaroid {
+  @apply bg-white p-4 pb-12 shadow-xl border border-slate-100 transition-all duration-300;
+  transform: rotate(var(--rotation));
+}
+.polaroid:hover {
+  @apply z-50 scale-105 rotate-0 shadow-2xl;
+}
+.confetti-bg {
+  background-image:
+    radial-gradient(circle, #d946ef 1px, transparent 1px),
+    radial-gradient(circle, #14b8a6 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position:
+    0 0,
+    20px 20px;
+  opacity: 0.1;
+} */
